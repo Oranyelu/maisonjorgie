@@ -1,3 +1,64 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-banner-1",
+      "description": "A stylish woman in a beige trench coat walking down a Parisian street.",
+      "imageUrl": "https://images.unsplash.com/photo-1578632292335-df3abbb0d586?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmYXNoaW9uJTIwbW9kZWx8ZW58MHx8fHwxNzYzMTE2NDE0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fashion model"
+    },
+    {
+      "id": "product-1-img-1",
+      "description": "The 'Éclat' Silk Blouse in ivory, front view on a mannequin.",
+      "imageUrl": "https://images.unsplash.com/photo-1694243382431-90d1934d6c3c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzaWxrJTIwYmxvdXNlfGVufDB8fHx8MTc2MzE4NDk5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silk blouse"
+    },
+    {
+      "id": "product-2-img-1",
+      "description": "The 'Rive' Gauche Trousers in black, flat lay.",
+      "imageUrl": "https://images.unsplash.com/photo-1704751659314-612627def7fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmxhY2slMjB0cm91c2Vyc3xlbnwwfHx8fDE3NjMyNDMyMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "black trousers"
+    },
+    {
+      "id": "product-3-img-1",
+      "description": "The 'Ciel' Cashmere Sweater in sky blue, folded.",
+      "imageUrl": "https://images.unsplash.com/photo-1687275170170-a54128a6d2b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjYXNobWVyZSUyMHN3ZWF0ZXJ8ZW58MHx8fHwxNzYzMjM3OTMxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cashmere sweater"
+    },
+    {
+      "id": "product-4-img-1",
+      "description": "The 'Jardin' Floral Dress, close-up on fabric.",
+      "imageUrl": "https://images.unsplash.com/photo-1517970640957-23d07d5ed08c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmbG9yYWwlMjBkcmVzc3xlbnwwfHx8fDE3NjMxNjkwODN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "floral dress"
+    },
+    {
+      "id": "product-5-img-1",
+      "description": "The 'Homme' Linen Shirt in white, on a model.",
+      "imageUrl": "https://images.unsplash.com/photo-1714568398464-fa1006821617?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuJTIwc2hpcnR8ZW58MHx8fHwxNzYzMTM3NDU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man shirt"
+    },
+    {
+      "id": "product-6-img-1",
+      "description": "The 'Voyage' Leather Tote in cognac, held by a model.",
+      "imageUrl": "https://images.unsplash.com/photo-1760624089496-01ae68a92d58?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsZWF0aGVyJTIwdG90ZXxlbnwwfHx8fDE3NjMyMjI1NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather tote"
+    },
+    {
+      "id": "collection-women",
+      "description": "A collection of women's apparel on display.",
+      "imageUrl": "https://images.unsplash.com/photo-1615233500379-44bceeb78d39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29tZW4lMjBjbG90aGluZ3xlbnwwfHx8fDE3NjMyNDMyMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "women clothing"
+    },
+    {
+      "id": "collection-men",
+      "description": "A collection of men's apparel on display.",
+      "imageUrl": "https://images.unsplash.com/photo-1490114538077-0a7f8cb49891?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtZW4lMjBjbG90aGluZ3xlbnwwfHx8fDE3NjMyNDMyMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "men clothing"
+    },
+    {
+      "id": "collection-accessories",
+      "description": "A collection of luxury accessories like bags and scarves.",
+      "imageUrl": "https://images.unsplash.com/photo-1762513461072-5008c7f6511d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsdXh1cnklMjBhY2Nlc3Nvcmllc3xlbnwwfHx8fDE3NjMyNDMyMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "luxury accessories"
+    }
+  ]
 }
